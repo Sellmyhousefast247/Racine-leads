@@ -1,110 +1,98 @@
 First Name,Last Name,Mailing Address,Mailing City,Mailing State,Mailing Zip,Property Address,Property City,Property State,Property Zip
+Ryan,Price,821 Hayes Ave,Racine,WI,53405,821 Hayes Ave,Racine,WI,53405
+Iris,Ivette Nunez,937 Center St,Racine,WI,53403,937 Center St,Racine,WI,53403
+Jacqueline,Renee Lesniak,4818 SHIRLEY AVENUE,Racine,WI,53406,4818 SHIRLEY AVE,,WI,
+Andy,A Quinones,1737 Villa St,Racine,WI,53404,1737 Villa St,Racine,WI,53404
+Garrett,Gene Anderson Turley,1015 Kingston Ave,Racine,WI,53402,1015 Kingston Ave,Racine,WI,53402
+Michele,D Wright,1625 Russet St,Racine,WI,53405,1625 Russet St,Racine,WI,53405
+Maria,Martinez,1511 Geneva St,Racine,WI,53404,,,WI,
+Cara,L Martin,,,WI,,,,WI,
+Clemmie Lee,Winston,1700 Maple St,Racine,WI,53404,1700 Maple St,Racine,WI,53404
+Leon,Reyes,5216 CORNERSTONE WAY,Racine,WI,53403,5216 CORNERSTONE WAY,Racine,WI,53403
+Brian,Scott Macemon,910 Grand Ave,Racine,WI,53403,910 Grand Ave,Racine,WI,53403
+Brian,Scott Macemon,910 Grand Ave,Racine,WI,53403,910 Grand Ave,Racine,WI,53403
+David R.,Green,736 Westlawn Ave,Racine,WI,53405,,,WI,
+Bernard W.,Settlemyer,,,WI,,,,WI,
+Jason,P Buttera Jr,,,WI,,,,WI,
+Robert,D Christensen,,,WI,,,,WI,
+Parmentier,Property Works Llc,,,WI,,,,WI,
+Mechanical,Masters Inc.,,,WI,,,,WI,
+Josiah,James,,,WI,,,,WI,
+Jerell,D Hawkins,,,WI,,,,WI,
+Marquan,C Williams,,,WI,,,,WI,
+The,Cardboard Collective Llc,,,WI,,,,WI,
+Jwv,Inc,,,WI,,,,WI,
+G&S,Transport Llc,,,WI,,,,WI,
+Dassow,& Sons Plumbing Inc,,,WI,,,,WI,
+Rj,Enterprise 8101 Llc,,,WI,,,,WI,
+Mangat,Petroleums Inc,,,WI,,,,WI,
+Inc.,Jeff'S Tools,,,WI,,,,WI,
+492,Pine Coffeehouse Llc,,,WI,,,,WI,
+Hd,Tools Llc,,,WI,,,,WI,
+Afc,Logistics Llc,,,WI,,,,WI,
+Mitraj,Inc,,,WI,,,,WI,
+Rainbow,Cleaning Systems Inc,,,WI,,,,WI,
+Inc.,Electrical Systems And Services,,,WI,,,,WI,
+Inc.,Richlonn'S,,,WI,,,,WI,
+Llc,Kresken Concrete,,,WI,,,,WI,
+Lazydays,Support Services Llc,,,WI,,,,WI,
 Sean,Phelps-Digman,2110 Blake Ave,Racine,WI,53404,2110 Blake Ave,Racine,WI,53404
 Daniel,C Gruen,925 S GREEN BAY RD,Racine,WI,53406,925 GREEN BAY RD S,,WI,
-Jean Marie,Kilby,1424 FOX TAIL DR #202U,Racine,WI,53406,1424 FOX TAIL DR 202U,,WI,
-"Alfred G, Jr",Rogers,1901 Racine St,Racine,WI,53403,1901 Racine St,Racine,WI,53403
+"Alfred G., Jr.",Rogers,1901 Racine St,Racine,WI,53403,1901 Racine St,Racine,WI,53403
 Nancy K.,Brown,816 UHEN CT.,Burlington,WI,53105,816 UHEN CT,,WI,
+Jean Marie,Kilby,1424 FOX TAIL DR #202U,Racine,WI,53406,1424 FOX TAIL DR 202U,,WI,
 Rae Miller,Robinson,2025 Case Ave,Racine,WI,53403,2025 Case Ave,Racine,WI,53403
+Susan A,Czarnecki,30332 BEACH VIEW LN,Waterford,WI,53185,30332 BEACH VIEW LN,Waterford,WI,53185
+David G.,Drier,616 Grove Ave,Racine,WI,53405,616 Grove Ave,Racine,WI,53405
+Donald J,Bucholz,610 9th St,Racine,WI,53403,610 Ninth St,,WI,
+James E.,Divan,8045 MC HENRY ST,Burlington,WI,53105,8045 MC HENRY ST,Burlington,WI,53105
+Lawrence,Kirby,5014 INDIAN HILLS DR,Racine,WI,53406,5014 INDIAN HILLS DR,Racine,WI,53406
+Arlie A.,Allen,1435 Deane Blvd,Racine,WI,53405,1435 Deane Blvd,Racine,WI,53405
+William L.,Murphy,35225 HILL VALLEY DR,East Troy,WI,53120,35225 HILL VALLEY DR,East Troy,WI,53120
+Louis Arturo,Ramos,1319 SUNNYSLOPE DR #206,Racine,WI,53406,1319 SUNNYSLOPE DR 206,,WI,
+Lois J.,Rose,4110 MILLER LN,Racine,WI,53405,4110 MILLER LN,Racine,WI,53405
+Eileen M,Avila,1112 Blaine Ave,Racine,WI,53405,4208 Fifteenth St,,WI,
+Jesse J.,Aguinaga,5218 Admiralty Ave,Racine,WI,53406,5218 Admiralty Ave,Racine,WI,53406
+Jeanna,Lowman,2924 5 MILE RD,Racine,WI,53402,2924 5 MILE RD,Racine,WI,53402
+Susan R.,Kowalski,7105 W WIND LAKE RD,Wind Lake,WI,53185,7105 WIND LAKE RD W,,WI,
+Donald S.,Kolonick,4043 NANTUCKET PLACE,Mount Pleasant,WI,53405,4043 NANTUCKET PL,,WI,
+Peter,Reesman,4325 S BEAUMONT AV,Kansasville,WI,53139,4325 BEAUMONT AVE S,,WI,
+Geraldine,Jones,416 Park View Dr,Racine,WI,53404,416 Park Vw,,WI,
+Eric John,Suhr,3700 Marquette St,Racine,WI,53402,3700 Marquette St,Racine,WI,53402
 Vanora E.,Reid,,,WI,,,,WI,
 Sharon,Carew,,,WI,,,,WI,
-Ajoni,Taylor,,,WI,,,,WI,
-Makeshia,Marie Penniex,,,WI,,,,WI,
-Genie,Webb,1921 Prospect St,Racine,WI,53404,1921 Prospect St,Racine,WI,53404
-Jeffrey,J Kwiatkowski,1109 Wolff St,Racine,WI,53402,1109 Wolff St,Racine,WI,53402
-Ivory,Dabney,3801 Spruce St,Racine,WI,53403,3801 Spruce St,Racine,WI,53403
-Deceased,The Estate Of Jeanna Lowman,,,WI,,,,WI,
-Joann,Bouikidis,727 Illinois St,Racine,WI,53405,727 Illinois St,Racine,WI,53405
-Anthony,R Nesheiwat,1901 Glen St,Racine,WI,53405,1901 Glen St,Racine,WI,53405
 Sari Vivian,Bogosian,1735 Rapids Dr,Racine,WI,53404,1733 Rapids Dr,,WI,
 Mark J,Barranco,826 Augusta St,Racine,WI,53402,826 Augusta St,Racine,WI,53402
 Heidi S,Tremmel,712 Blaine Ave,Racine,WI,53405,712 Blaine Ave,Racine,WI,53405
-Stephen,K Steiner,7619 BIRCH LN,Waterford,WI,53185,7619 BIRCH LN,Waterford,WI,53185
-Sabrina,Delotell,1132 Jefferson St,Racine,WI,53404,1132 Jefferson St,Racine,WI,53404
-Eric,M Brown,8543 GITTINGS RD,Mt Pleasant,WI,53406,8543 GITTINGS RD,Mt Pleasant,WI,53406
-Donald J,Bucholz,610 9th St,Racine,WI,53403,610 Ninth St,,WI,
-Arlie A.,Allen,1435 Deane Blvd,Racine,WI,53405,1435 Deane Blvd,Racine,WI,53405
-Susan A,Czarnecki,30332 BEACH VIEW LN,Waterford,WI,53185,30332 BEACH VIEW LN,Waterford,WI,53185
-David G.,Drier,616 Grove Ave,Racine,WI,53405,616 Grove Ave,Racine,WI,53405
-William L.,Murphy,35225 HILL VALLEY DR,East Troy,WI,53120,35225 HILL VALLEY DR,East Troy,WI,53120
-James E.,Divan,8045 MC HENRY ST,Burlington,WI,53105,8045 MC HENRY ST,Burlington,WI,53105
-Lawrence,Kirby,5014 INDIAN HILLS DR,Racine,WI,53406,5014 INDIAN HILLS DR,Racine,WI,53406
-Louis Arturo,Ramos,1319 SUNNYSLOPE DR #206,Racine,WI,53406,1319 SUNNYSLOPE DR 206,,WI,
-Lois J.,Rose,4110 MILLER LN,Racine,WI,53405,4110 MILLER LN,Racine,WI,53405
-Jesse J.,Aguinaga,5218 Admiralty Ave,Racine,WI,53406,5218 Admiralty Ave,Racine,WI,53406
-Jeanna,Lowman,2924 5 MILE RD,Racine,WI,53402,2924 5 MILE RD,Racine,WI,53402
-Donald S.,Kolonick,4043 NANTUCKET PLACE,Mount Pleasant,WI,53405,4043 NANTUCKET PL,,WI,
-Peter,Reesman,4325 S BEAUMONT AV,Kansasville,WI,53139,4325 BEAUMONT AVE S,,WI,
-Eileen M,Avila,1112 Blaine Ave,Racine,WI,53405,4208 Fifteenth St,,WI,
-Geraldine,Jones,416 Park View Dr,Racine,WI,53404,416 Park Vw,,WI,
-Eric John,Suhr,3700 Marquette St,Racine,WI,53402,3700 Marquette St,Racine,WI,53402
-Susan R.,Kowalski,7105 W WIND LAKE RD,Wind Lake,WI,53185,7105 WIND LAKE RD W,,WI,
-Dale,Welbon,,,WI,,,,WI,
-Carol,Thurber,,,WI,,,,WI,
-Anthony,D Brown,,,WI,,,,WI,
-Jordan,C Kobylinski,,,WI,,,,WI,
-Carey,A Owen,,,WI,,,,WI,
-Lazar,Radicevic,,,WI,,,,WI,
-David,L Ferrell Jr,,,WI,,,,WI,
-Leah,A Kohel,,,WI,,,,WI,
-Betty,J Jackson,,,WI,,,,WI,
-Sarah,Holmquist,3651 92ND PL,Sturtevant,WI,53177,3651 92ND PL,Sturtevant,WI,53177
-Antonio,J Colwell,,,WI,,,,WI,
-George,S Thomas,3301 19th St,Racine,WI,53405,,,WI,
-Antonio,J Colwell,,,WI,,,,WI,
-Timothy,L Searcy,,,WI,,,,WI,
-George,S Thomas,3301 19th St,Racine,WI,53405,,,WI,
-George,S Thomas,3301 19th St,Racine,WI,53405,,,WI,
-Summers,R Ward,,,WI,,,,WI,
-Scout,Mobile Surveillance Systems Llc,,,WI,,,,WI,
-Nikova,D. Stewart,,,WI,,,,WI,
-Victor,Salazar,,,WI,,,,WI,
-Jill,Ryan,,,WI,,,,WI,
-Eileen,M. Devine,8125 W 5 MILE RD,Franksville,WI,53126,,,WI,
-Life,Warriors Llc,,,WI,,,,WI,
-Mackenzie'S,Vision Llc,,,WI,,,,WI,
-Inc.,Electrical Systems And Services,,,WI,,,,WI,
-Mia,Property Services,,,WI,,,,WI,
-The,High Clazz Llc,,,WI,,,,WI,
-Middle-Tn,Family Services Center,,,WI,,,,WI,
-R,Garcia Llc,,,WI,,,,WI,
-Gamblers,Llc,,,WI,,,,WI,
+Ajoni,Taylor,,,WI,,,,WI,
+Betty J.,Berryhill,,,WI,,,,WI,
 Paula,Story,,,WI,,,,WI,
 Jesse,Wotnoske,,,WI,,,,WI,
 Charlene M.,Orlikowski,,,WI,,,,WI,
-David A.,Brinza,,,WI,,,,WI,
-Kyle,Michel,,,WI,,,,WI,
-Llc,Carrington Mortgage Services,,,WI,,,,WI,
-Callan L,Richter,,,WI,,,,WI,
-Michael D.,Thomas,7860 W LAKESHORE DR,Burlington,WI,53105,,,WI,
-Betty J.,Berryhill,,,WI,,,,WI,
+Janis E.,Ristow,5619 DORSET AVENUE,Racine,WI,53406,,,WI,
+Kelly Jo,Kilmartin,,,WI,,,,WI,
+Michael D.,Thomas,521 Thirteenth Ave,Racine,WI,53403,,,WI,
+Diane,Basterash,,,WI,,,,WI,
+Franklin M.,Studrawa,,,WI,,,,WI,
 David Lee,Tyler,,,WI,,,,WI,
 Dawn,Cooper,,,WI,,,,WI,
 Vincent L.,Thomas,,,WI,,,,WI,
-Janis E.,Ristow,5619 DORSET AVE,Racine,WI,53406,,,WI,
-Kelly Jo,Kilmartin,,,WI,,,,WI,
-William D.,Kriegs,,,WI,,,,WI,
-Haig,Derderian,2921 Old Mill Dr,Racine,WI,53405,,,WI,
-"Donald A., Jr.",Halbur,,,WI,,,,WI,
-Diane,Basterash,,,WI,,,,WI,
-Franklin M.,Studrawa,,,WI,,,,WI,
-Victor,Hernandez,1212 Superior St,Racine,WI,53404,,,WI,
 George D.,Koval,1025 CARLTON DR,Racine,WI,53402,,,WI,
 James T.,Vogt,,,WI,,,,WI,
 Nancy,Maerzke,,,WI,,,,WI,
+William D.,Kriegs,,,WI,,,,WI,
+Haig,Derderian,2921 Old Mill Dr,Racine,WI,53405,,,WI,
+"Donald A., Jr.",Halbur,,,WI,,,,WI,
+Rosemond,Harleston,,,WI,,,,WI,
+Victor,Hernandez,1212 Superior St,Racine,WI,53404,,,WI,
+"Chad T., Jr.",Held,2913 90TH ST,Sturtevant,WI,53177,,,WI,
 Julie T,Jules,,,WI,,,,WI,
-Timothy R.,Williams,721 HIGH ST,Union Grove,WI,53182,,,WI,
+Timothy R.,Williams,1009 EASTBROOK DRIVE,Burlington,WI,53105,,,WI,
 Robert,Duller,,,WI,,,,WI,
 William,Cline,,,WI,,,,WI,
-Rosemond,Harleston,,,WI,,,,WI,
+Francoise Huu,Phan,,,WI,,,,WI,
 Margaret,Clayton Carpenter,,,WI,,,,WI,
 Margaret A.,Trandel,,,WI,,,,WI,
-"Chad T., Jr.",Held,2323 Green St,Racine,WI,53402,,,WI,
+Dale,Welbon,,,WI,,,,WI,
+Carol,Thurber,,,WI,,,,WI,
 Peggy,Martin,,,WI,,,,WI,
-Francoise Huu,Phan,,,WI,,,,WI,
-Eleasar,Estrada,,,WI,,,,WI,
-Courtney,Dock,,,WI,,,,WI,
-Amy,R Townsend,,,WI,,,,WI,
-Zeigler,Racine I Llc,,,WI,,,,WI,
-Leticia,P Gumm,,,WI,,,,WI,
-Megan,Gnader,,,WI,,,,WI,
-Mark,Rindhl,,,WI,,,,WI,
