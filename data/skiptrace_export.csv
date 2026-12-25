@@ -1,15 +1,11 @@
 First Name,Last Name,Mailing Address,Mailing City,Mailing State,Mailing Zip,Property Address,Property City,Property State,Property Zip
 Justin,Loesch,108 W GROVE STREET,Burlington,WI,53105,108 GROVE ST W,,WI,
-George Alan,Meyers,1000 Villa St,Racine,WI,53403,,,WI,
-Ashley,Albright,,,WI,,,,WI,
-Inc.,Electrical Systems And Services,,,WI,,,,WI,
 Nicola,C Morrone,1738 Orchard St,Racine,WI,53405,1738 Orchard St,Racine,WI,53405
 Jeremy,M Aldert,3336 6th Ave,Racine,WI,53402,3336 Sixth Ave,,WI,
 Lorraine,Rutherford,,,WI,,,,WI,
 Angelia,J. Swanagan,,,WI,,,,WI,
 Aida,Pinto,,,WI,,,,WI,
 Deceased,The Estate Of Shane M. Campbell,,,WI,,,,WI,
-Shane M.,Campbell,1322 Indiana St,Racine,WI,53405,1322 Indiana St,Racine,WI,53405
 Lawrence T.,Vanko,P. O. Box 221,Franksville,WI,53126,2739 COTTAGE DR,,WI,
 Stephanie,Grover,1617 Ohio St,Racine,WI,53405,1617 Ohio St,Racine,WI,53405
 William L.,Murphy,35225 HILL VALLEY DR,East Troy,WI,53120,35225 HILL VALLEY DR,East Troy,WI,53120
@@ -31,15 +27,18 @@ Jean Marie,Kilby,1424 FOX TAIL DR #202U,Racine,WI,53406,1424 FOX TAIL DR 202U,,W
 "Alfred G., Jr.",Rogers,1901 Racine St,Racine,WI,53403,1901 Racine St,Racine,WI,53403
 Nancy K.,Brown,816 UHEN CT.,Burlington,WI,53105,816 UHEN CT,,WI,
 Rae Miller,Robinson,2025 Case Ave,Racine,WI,53403,2025 Case Ave,Racine,WI,53403
+Shane M.,Campbell,1322 Indiana St,Racine,WI,53405,1322 Indiana St,Racine,WI,53405
 Richard,Erbe,904 AUGUSTA #5B,Waterford,WI,53185,904 AUGUSTA,,WI,
 Mary,Schrank,2814 INDIAN TRL,Caledonia,WI,53402,2814 INDIAN TRL,Caledonia,WI,53402
+George Alan,Meyers,1000 Villa St,Racine,WI,53403,,,WI,
 Javail,Hilliard,211 ROBIN HILL DR,Racine,WI,53406,,,WI,
 Stephen,Omdahl,,,WI,,,,WI,
 Joshua,James Theigs,,,WI,,,,WI,
 Nathanial,Vallin,,,WI,,,,WI,
 Megale,Mcneely,,,WI,,,,WI,
 Glynis,G Kimbrough,,,WI,,,,WI,
-Inc.,Chapman Property Management,,,WI,,,,WI,
+Ashley,Albright,,,WI,,,,WI,
+Inc.,Electrical Systems And Services,,,WI,,,,WI,
 Cinmeon,H Bowers,,,WI,,,,WI,
 Lazydays,Support Services Llc,,,WI,,,,WI,
 Oxford,Dental Llc,,,WI,,,,WI,
@@ -58,9 +57,6 @@ H,& H Son Construction Llc,,,WI,,,,WI,
 Juvosha,Diggins,,,WI,,,,WI,
 Apt,Wisconsin Llc,,,WI,,,,WI,
 Inc.,Electrical Systems And Services,,,WI,,,,WI,
-Derrick,A. Luke,,,WI,,,,WI,
-Manfred,Wihowski,,,WI,,,,WI,
-Karamdeep,S Randhawa,,,WI,,,,WI,
 David Lee,Tyler,,,WI,,,,WI,
 Dawn,Cooper,,,WI,,,,WI,
 Vincent L.,Thomas,,,WI,,,,WI,
@@ -92,4 +88,7 @@ Vanora E.,Reid,,,WI,,,,WI,
 Sharon,Carew,,,WI,,,,WI,
 Allen D.,Miller,,,WI,,,,WI,
 Mae H.,Mason,,,WI,,,,WI,
-Yuliana,Castro-Villanueva,,,WI,,,,WI,
+Inc.,Chapman Property Management,,,WI,,,,WI,
+Derrick,A. Luke,,,WI,,,,WI,
+Manfred,Wihowski,,,WI,,,,WI,
+Karamdeep,S Randhawa,,,WI,,,,WI,
