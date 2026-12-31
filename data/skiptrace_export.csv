@@ -1,17 +1,10 @@
 First Name,Last Name,Mailing Address,Mailing City,Mailing State,Mailing Zip,Property Address,Property City,Property State,Property Zip
-Deborah,Rogers,915 CENTER ST,Union Grove,WI,53182,915 CENTER ST,Union Grove,WI,53182
 Joe,Ruiz,4541 RIDGECREST DR,Mt Pleasant,WI,53403,4541 RIDGECREST DR,Mt Pleasant,WI,53403
-Shanell,Espinoza,,,WI,,,,WI,
-Kathleen,Ritt,1238 Jones Ave,Racine,WI,53402,,,WI,
-Joyce V.,Babe,10328 KRAUT ROAD,Franksville,WI,53126,,,WI,
-Colhby,T Reed,,,WI,,,,WI,
-Angela,Przyzycki,,,WI,,,,WI,
-Melody,Hiton,9165 S 94th St,Franklin,WI,53132,,,WI,
-Leslie,S Grenier,,,WI,,,,WI,
-My,Affordable Flooring Llc,,,WI,,,,WI,
+Deborah,Rogers,915 CENTER ST,Union Grove,WI,53182,915 CENTER ST,Union Grove,WI,53182
 Maude,H Ford-Jelks,2800 Brentwood Dr,Racine,WI,53403,2800 Brentwood Dr,Racine,WI,53403
 Matthew,T Britson,2314 20th St,Racine,WI,53403,2314 Twentieth St,,WI,
-Justin,Loesch,108 W GROVE STREET,Burlington,WI,53105,108 GROVE ST W,,WI,
+Kathleen,Ritt,1238 Jones Ave,Racine,WI,53402,,,WI,
+Shanell,Espinoza,,,WI,,,,WI,
 Thomas,Montemurro,"3120 WOOD ROAD, UNIT 12U",Mount Pleasant,WI,53406,3120 WOOD RD 12,,WI,
 Todd,Lulinski,1132 58TH RD,Union Grove,WI,53182,1132 58TH RD,Union Grove,WI,53182
 Renee,L Shay,827 Russet St,Racine,WI,53403,827 Russet St,Racine,WI,53403
@@ -39,10 +32,15 @@ Shane M.,Campbell,1322 Indiana St,Racine,WI,53405,1322 Indiana St,Racine,WI,5340
 Richard,Erbe,904 AUGUSTA #5B,Waterford,WI,53185,904 AUGUSTA,,WI,
 Mary,Schrank,2814 INDIAN TRL,Caledonia,WI,53402,2814 INDIAN TRL,Caledonia,WI,53402
 Lawrence T.,Vanko,P. O. Box 221,Franksville,WI,53126,2739 COTTAGE DR,,WI,
+Joyce V.,Babe,10328 KRAUT ROAD,Franksville,WI,53126,,,WI,
 Ann,Bozdogan,,,WI,,,,WI,
+Melody,Hiton,9165 S 94th St,Franklin,WI,53132,,,WI,
+Leslie,S Grenier,,,WI,,,,WI,
+My,Affordable Flooring Llc,,,WI,,,,WI,
+Colhby,T Reed,,,WI,,,,WI,
+Angela,Przyzycki,,,WI,,,,WI,
 Kierra,E Williams,,,WI,,,,WI,
 Mykicia,Lovelace,,,WI,,,,WI,
-Stephanie,Grover,1617 Ohio St,Racine,WI,53405,1617 Ohio St,Racine,WI,53405
 Lauren,Kutz,,,WI,,,,WI,
 Hd,Tools Llc,,,WI,,,,WI,
 Douglas,Ave Diner Llc,,,WI,,,,WI,
@@ -83,5 +81,3 @@ Allen D.,Miller,,,WI,,,,WI,
 Mae H.,Mason,,,WI,,,,WI,
 George Alan,Meyers,1000 Villa St,Racine,WI,53403,,,WI,
 Javail,Hilliard,211 ROBIN HILL DR,Racine,WI,53406,,,WI,
-Ashley,Albright,,,WI,,,,WI,
-Inc.,Electrical Systems And Services,,,WI,,,,WI,
