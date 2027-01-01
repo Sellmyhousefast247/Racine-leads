@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-31T20:29:17.413633",
+  "fetched_at": "2027-01-01T20:46:46.414397",
   "county": "Racine",
   "source": "Racine County, WI -- WCCA Courts + Sheriff Sales + Parcel API",
   "date_range": {
-    "start": "2026-12-24",
-    "end": "2026-12-31"
+    "start": "2026-12-25",
+    "end": "2027-01-01"
   },
   "total": 82,
-  "new_7d": 32,
+  "new_7d": 31,
   "with_address": 31,
   "by_cat": {
     "FC": 6,
@@ -165,7 +165,7 @@
       "prop_city": "",
       "prop_state": "WI",
       "prop_zip": "",
-      "mail_address": "1238 Jones Ave",
+      "mail_address": "2323 N Wisconsin St",
       "mail_city": "Racine",
       "mail_state": "WI",
       "mail_zip": "53402",
@@ -175,10 +175,10 @@
         "New this week"
       ],
       "score": 55,
-      "status": "EXISTING",
+      "status": "CHANGED",
       "first_seen": "2026-12-30",
       "rid": "6ce96e998baec2d2",
-      "content_hash": "99a163618ca7054b",
+      "content_hash": "4e0f290e8248924b",
       "cat_code": "FC",
       "absentee": false,
       "out_of_state": false
@@ -1862,19 +1862,19 @@
       "prop_city": "",
       "prop_state": "WI",
       "prop_zip": "",
-      "mail_address": "2921 Old Mill Dr",
+      "mail_address": "719 Kingston Ave",
       "mail_city": "Racine",
       "mail_state": "WI",
-      "mail_zip": "53405",
+      "mail_zip": "53402",
       "clerk_url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026PR000347&countyNo=51",
       "flags": [
         "Probate / estate"
       ],
       "score": 42,
-      "status": "EXISTING",
+      "status": "CHANGED",
       "first_seen": "2026-11-04",
       "rid": "45506aa742c96a3d",
-      "content_hash": "0704d3279b7f5298",
+      "content_hash": "11f20e077c5ca923",
       "cat_code": "PRO",
       "absentee": false,
       "out_of_state": false
@@ -2234,7 +2234,7 @@
       "prop_city": "",
       "prop_state": "WI",
       "prop_zip": "",
-      "mail_address": "2712 WISCONSIN ST",
+      "mail_address": "2913 90TH ST",
       "mail_city": "Sturtevant",
       "mail_state": "WI",
       "mail_zip": "53177",
@@ -2243,10 +2243,10 @@
         "Probate / estate"
       ],
       "score": 42,
-      "status": "EXISTING",
+      "status": "CHANGED",
       "first_seen": "2026-11-24",
       "rid": "d21d3ab570564f0d",
-      "content_hash": "f5fef06b50c8b1de",
+      "content_hash": "9dc0aeb99dfe6e05",
       "cat_code": "PRO",
       "absentee": false,
       "out_of_state": false
